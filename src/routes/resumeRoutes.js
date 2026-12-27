@@ -2,7 +2,9 @@ const express = require("express");
 const multer = require("multer");
 
 const {
-    uploadResume
+    uploadResume,
+    getResumeById,
+    getAllResumes
 } = require("../controllers/resumeController");
 
 const router = express.Router();
@@ -44,5 +46,12 @@ router.post(
     upload.single("resume"),
     uploadResume
 );
-
+router.get(
+    "/",
+    getAllResumes
+);
+router.get(
+    "/:id",
+    getResumeById
+);
 module.exports = router;
