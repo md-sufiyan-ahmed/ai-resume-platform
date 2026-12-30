@@ -1,6 +1,6 @@
 const express = require("express");
 const multer = require("multer");
-
+const { protect } = require("../middleware/authMiddleware");
 const {
     uploadResume,
     getResumeById,
@@ -41,17 +41,24 @@ const upload = multer({
 
 });
 
+
 router.post(
     "/upload",
+    protect,
     upload.single("resume"),
     uploadResume
 );
+
 router.get(
     "/",
+    protect,
     getAllResumes
 );
+
 router.get(
     "/:id",
+    protect,
     getResumeById
 );
+
 module.exports = router;

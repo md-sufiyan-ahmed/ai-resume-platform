@@ -1,5 +1,7 @@
+
 const mongoose = require("mongoose");
 const Resume = require("../models/Resume");
+
 const {
     extractResumeText
 } = require("../services/resumeService");
@@ -28,7 +30,12 @@ async function uploadResume(req, res) {
         }
 
         const analyzedResume = await analyzeResume(extractedText);
-        const savedResume = await Resume.create(analyzedResume);
+
+        // Associate resume with logged-in user
+        const savedResume = await Resume.create({
+            ...analyzedResume,
+            user: req.user.id
+        });
 
         return res.status(200).json({
             success: true,
@@ -36,7 +43,7 @@ async function uploadResume(req, res) {
             resumeId: savedResume._id,
             filename: req.file.originalname,
             text: extractedText,
-            resume: analyzedResume
+            resume: savedResume
         });
 
     } catch (error) {
@@ -62,15 +69,22 @@ async function uploadResume(req, res) {
         });
     }
 }
+
+
 async function getResumeById(req, res) {
-        try {
-            if (!mongoose.Types.ObjectId.isValid(req.params.id)) {
-                return res.status(400).json({
+    try {
+        if (!mongoose.Types.ObjectId.isValid(req.params.id)) {
+            return res.status(400).json({
                 success: false,
                 message: "Invalid resume ID"
-                });
-            }
-        const resume = await Resume.findById(req.params.id);
+            });
+        }
+
+        // Find resume belonging to logged-in user
+        const resume = await Resume.findOne({
+            _id: req.params.id,
+            user: req.user.id
+        });
 
         if (!resume) {
             return res.status(404).json({
@@ -94,6 +108,8 @@ async function getResumeById(req, res) {
         });
     }
 }
+
+
 async function getAllResumes(req, res) {
     try {
         const page = Number(req.query.page ?? 1);
@@ -114,12 +130,17 @@ async function getAllResumes(req, res) {
 
         const skip = (page - 1) * limit;
 
-        const resumes = await Resume.find()
+        // Retrieve only resumes belonging to logged-in user
+        const resumes = await Resume.find({
+            user: req.user.id
+        })
             .sort({ createdAt: -1 })
             .skip(skip)
             .limit(limit);
 
-        const totalResumes = await Resume.countDocuments();
+        const totalResumes = await Resume.countDocuments({
+            user: req.user.id
+        });
 
         return res.status(200).json({
             success: true,
@@ -145,6 +166,8 @@ async function getAllResumes(req, res) {
         });
     }
 }
+
+
 module.exports = {
     uploadResume,
     getResumeById,

@@ -1,3 +1,4 @@
+
 const express = require("express");
 
 const {
@@ -8,12 +9,20 @@ const {
     deleteJob
 } = require("../controllers/jobController");
 
+const {
+    protect,
+    authorizeRoles
+} = require("../middleware/authMiddleware");
+
 const router = express.Router();
 
-router.post("/", createJob);
+// Public routes
 router.get("/", getAllJobs);
 router.get("/:id", getJobById);
-router.put("/:id", updateJob);
-router.delete("/:id", deleteJob);
+
+// Admin-only routes
+router.post("/", protect, authorizeRoles("admin"), createJob);
+router.put("/:id", protect, authorizeRoles("admin"), updateJob);
+router.delete("/:id", protect, authorizeRoles("admin"), deleteJob);
 
 module.exports = router;

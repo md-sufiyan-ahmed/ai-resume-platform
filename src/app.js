@@ -9,7 +9,7 @@ const connectDB = require("./config/db");
 const resumeRoutes = require("./routes/resumeRoutes");
 const jobRoutes = require("./routes/jobRoutes");
 const matchingRoutes = require("./routes/matchingRoutes");
-
+const authRoutes = require("./routes/authRoutes");
 
 const app = express();
 
@@ -35,6 +35,7 @@ app.get("/api/health", (req, res) => {
 app.use("/api/resume", resumeRoutes);
 app.use("/api/jobs", jobRoutes);
 app.use("/api/matching", matchingRoutes);
+app.use("/api/auth", authRoutes);
 
 app.use((err, req, res, next) => {
 

@@ -1,4 +1,5 @@
 const express = require("express");
+const { protect } = require("../middleware/authMiddleware");
 
 const {
     getRecommendations
@@ -6,6 +7,6 @@ const {
 
 const router = express.Router();
 
-router.get("/:resumeId", getRecommendations);
+router.get("/:resumeId", protect, getRecommendations);
 
 module.exports = router;
