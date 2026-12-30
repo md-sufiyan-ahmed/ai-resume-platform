@@ -3,13 +3,19 @@ require("dotenv").config();
 
 const express = require("express");
 const multer = require("multer");
+const cors = require("cors");
 
 const connectDB = require("./config/db");
 const resumeRoutes = require("./routes/resumeRoutes");
 const jobRoutes = require("./routes/jobRoutes");
 const matchingRoutes = require("./routes/matchingRoutes");
 
+
 const app = express();
+
+app.use(cors({
+    origin: "http://localhost:5173"
+}));
 
 const PORT = process.env.PORT || 3000;
 

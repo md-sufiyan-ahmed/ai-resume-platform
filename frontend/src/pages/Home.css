@@ -1,0 +1,470 @@
+
+/* ========================================
+   HOME PAGE
+======================================== */
+
+/* Home Background */
+.home {
+  padding: 60px 20px;
+  min-height: 100vh;
+
+  background: linear-gradient(
+    to bottom,
+    #0f172a 0%,
+    #334155 15%,
+    #94a3b8 35%,
+    #e2e8f0 60%,
+    #f8fafc 80%,
+    #ffffff 100%
+  );
+}
+
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+.hero-section {
+  background: linear-gradient(
+    135deg,
+    #0f172a 0%,
+    #1e293b 40%,
+    #475569 75%,
+    #94a3b8 100%
+  );
+  padding: 80px 30px;
+  border-radius: 24px;
+  color: white;
+  overflow: hidden;
+  text-align: center;
+}
+.hero-section h1 {
+  font-family: 'Inter', sans-serif;
+  font-size: 52px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 auto 20px;
+  letter-spacing: -1.5px;
+  text-align: center;
+}
+
+.hero-section h1 span {
+  color: #bfdbfe;
+}
+
+.hero-section > p {
+  max-width: 650px;
+  margin: 0 auto 40px;
+  color: #cbd5e1;
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  line-height: 1.8;
+  text-align: center;
+}
+/* ========================================
+   RESUME UPLOAD CARD
+======================================== */
+
+
+.upload-card {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 40px;
+
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.12);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.upload-card h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* Upload File Button */
+
+.upload-button {
+  display: inline-block;
+  width: 100%;
+  max-width: 300px;
+
+  background-color: #1e40af;
+  color: #ffffff;
+
+  padding: 15px 20px;
+  border-radius: 9px;
+
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+.upload-button:hover {
+  background-color: #1e3a8a;
+  transform: translateY(-2px);
+}
+
+/* Selected File */
+
+.selected-file {
+  color: #047857;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+/* ========================================
+   PRIMARY BUTTON
+======================================== */
+
+.primary-button {
+  width: 100%;
+  max-width: 300px;
+  background-color: #059669;
+  color: white;
+  border: none;
+  padding: 15px 20px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.primary-button:hover {
+  background-color: #047857;
+  transform: translateY(-2px);
+}
+
+.primary-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ========================================
+   RECOMMENDATION BUTTON
+======================================== */
+
+.recommendation-button {
+  display: block;
+  margin: 30px auto;
+  padding: 15px 30px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.recommendation-button:hover {
+  background-color: #1d4ed8;
+}
+
+.recommendation-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* ========================================
+   ERROR MESSAGE
+======================================== */
+
+.error-message {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 14px 18px;
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  font-size: 15px;
+  text-align: center;
+}
+
+/* ========================================
+   INFORMATION SECTION
+======================================== */
+
+.info-section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 35px;
+  background-color: #f9fafb;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.info-section h2 {
+  color: #111827;
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.info-section p {
+  color: #4b5563;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ========================================
+   HOW IT WORKS SECTION
+======================================== */
+
+.how-it-works {
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 50px 30px;
+  text-align: center;
+}
+
+.how-it-works > h2 {
+  font-size: 34px;
+  color: #111827;
+  margin-bottom: 15px;
+}
+
+.section-subtitle {
+  color: #64748b;
+  font-size: 17px;
+  margin-bottom: 45px;
+}
+
+/* Steps Grid */
+
+.steps-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Individual Step Card */
+
+.step-card {
+  background: #ffffff;
+  padding: 35px 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(79, 70, 229, 0.12);
+}
+
+.step-icon {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.step-card span {
+  display: inline-block;
+  color: #4f46e5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+}
+
+.step-card h3 {
+  color: #111827;
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+.step-card p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ========================================
+   ABOUT SECTION
+======================================== */
+
+.about-section {
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 65px 50px;
+  background: linear-gradient(135deg, #eef2ff, #f5f3ff);
+  border: 1px solid #e0e7ff;
+  border-radius: 22px;
+}
+
+.about-content {
+  max-width: 850px;
+  margin: auto;
+}
+
+.about-label {
+  display: inline-block;
+  color: #4f46e5;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.about-content h2 {
+  color: #111827;
+  font-size: 38px;
+  line-height: 1.3;
+  margin-bottom: 22px;
+}
+
+.about-content h2 span {
+  color: #4f46e5;
+}
+
+.about-content > p {
+  color: #475569;
+  font-size: 17px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+
+/* About Features */
+
+.about-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 30px;
+}
+
+.about-features div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #1e293b;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.about-features div span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: #4f46e5;
+  color: white;
+  border-radius: 50%;
+  font-size: 14px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - TABLET & MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+
+  /* Home */
+
+  .home {
+    padding: 40px 15px;
+  }
+
+  /* Hero */
+
+  .hero-section {
+    padding: 55px 20px;
+  }
+
+  .hero-section h1 {
+    font-size: 32px;
+  }
+
+  .hero-section > p {
+    font-size: 16px;
+  }
+
+  /* Upload Card */
+
+  .upload-card {
+    padding: 25px 18px;
+  }
+
+  .upload-button,
+  .primary-button {
+    width: 100%;
+    max-width: 350px;
+    padding: 14px 18px;
+    font-size: 15px;
+  }
+
+  .recommendation-button {
+    width: 100%;
+    max-width: 350px;
+    padding: 14px 18px;
+    font-size: 15px;
+  }
+
+  /* Information Section */
+
+  .info-section {
+    margin: 30px 0;
+    padding: 25px 20px;
+  }
+
+  .info-section h2 {
+    font-size: 23px;
+  }
+
+  .info-section p {
+    font-size: 15px;
+  }
+
+  /* How It Works */
+
+  .how-it-works {
+    padding: 35px 15px;
+    margin: 40px auto;
+  }
+
+  .how-it-works > h2 {
+    font-size: 27px;
+  }
+
+  .steps-container {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .step-card {
+    padding: 28px 20px;
+  }
+
+  /* About Section */
+
+  .about-section {
+    margin: 40px 15px;
+    padding: 35px 22px;
+  }
+
+  .about-content h2 {
+    font-size: 28px;
+  }
+
+  .about-content > p {
+    font-size: 15px;
+  }
+
+  .about-features {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

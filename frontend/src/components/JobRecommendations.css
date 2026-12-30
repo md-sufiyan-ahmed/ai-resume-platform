@@ -1,0 +1,465 @@
+
+/* ========================================
+   JOB RECOMMENDATIONS - MAIN CONTAINER
+======================================== */
+
+.job-recommendations {
+  max-width: 1450px;
+  margin: 55px auto;
+  padding: 20px;
+}
+
+/* ========================================
+   SECTION HEADER
+======================================== */
+
+.recommendations-header {
+  margin-bottom: 35px;
+}
+
+.recommendations-header h2 {
+  font-size: 38px;
+  color: #0f172a;
+  margin-bottom: 12px;
+  font-weight: 800;
+}
+
+.recommendations-header h2 span {
+  color: #2563eb;
+}
+
+.recommendations-header p {
+  color: #475569;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* ========================================
+   SUMMARY CARDS
+======================================== */
+
+.recommendation-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 35px;
+}
+
+.stat-card {
+  padding: 25px;
+  border-radius: 18px;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  transition: transform 0.3s ease;
+}
+
+.stat-card:nth-child(2) {
+  background: #ecfdf5;
+  border-color: #d1fae5;
+}
+
+.stat-card:nth-child(3) {
+  background: #f3e8ff;
+  border-color: #e9d5ff;
+}
+
+.stat-card:nth-child(4) {
+  background: #fff7ed;
+  border-color: #ffedd5;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.stat-card h3 {
+  color: #0f172a;
+  font-size: 27px;
+  margin-bottom: 7px;
+}
+
+.stat-card p {
+  color: #334155;
+  font-size: 15px;
+}
+
+/* ========================================
+   JOB CARDS
+======================================== */
+
+.jobs-container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.job-card {
+  display: grid;
+  grid-template-columns: 1.1fr 1.2fr 0.55fr;
+  align-items: center;
+  gap: 25px;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #dbe3f0;
+  border-radius: 19px;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.05);
+  transition: all 0.3s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-3px);
+  border-color: #93c5fd;
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.09);
+}
+
+/* ========================================
+   JOB OVERVIEW
+======================================== */
+
+.job-overview {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Job heading */
+
+.job-heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.company-logo {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eff6ff;
+  color: #2563eb;
+  border-radius: 12px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.job-title-info {
+  flex: 1;
+  min-width: 120px;
+}
+
+.job-title-info h3 {
+  color: #0f172a;
+  font-size: 21px;
+  margin-bottom: 5px;
+}
+
+.job-title-info p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+/* Top match badge */
+
+.top-match {
+  display: inline-block;
+  background: #fef3c7;
+  color: #92400e;
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Location and experience */
+
+.job-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.job-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.job-meta svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: #64748b;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+/* Job description */
+
+.job-description {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.job-description span {
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+}
+
+.job-description p {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ========================================
+   MATCHED SKILLS
+======================================== */
+
+.job-match-details {
+  min-width: 0;
+  padding: 5px 20px;
+  border-left: 1px solid #dbe3f0;
+  border-right: 1px solid #dbe3f0;
+}
+
+.job-match-details h4 {
+  color: #0f172a;
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+
+.matched-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.matched-skills span {
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 8px 13px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.job-match-details .breakdown-title {
+  margin-bottom: 15px;
+}
+
+/* ========================================
+   MATCH PROGRESS BARS
+======================================== */
+
+.progress-row {
+  display: grid;
+  grid-template-columns: 135px 1fr 38px;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.progress-row span {
+  color: #334155;
+  font-size: 13px;
+}
+
+.progress-row strong {
+  color: #0f172a;
+  font-size: 14px;
+  text-align: right;
+}
+
+.progress-track {
+  height: 11px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #2563eb, #0ea5e9);
+  border-radius: 20px;
+}
+
+.semantic-fill {
+  background: linear-gradient(90deg, #8b5cf6, #a855f7);
+}
+
+/* ========================================
+   OVERALL MATCH SCORE
+======================================== */
+
+.job-score {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.score-circle {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.score-inner {
+  width: 88px;
+  height: 88px;
+  background: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.score-inner strong {
+  color: #0f172a;
+  font-size: 25px;
+}
+
+.score-inner span {
+  color: #475569;
+  font-size: 13px;
+}
+
+.match-label {
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* ========================================
+   EMPTY STATE
+======================================== */
+
+.no-jobs {
+  text-align: center;
+  padding: 45px 20px;
+  color: #64748b;
+}
+
+.no-jobs h3 {
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - TABLET
+======================================== */
+
+@media (max-width: 1000px) {
+  .job-card {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .job-match-details {
+    border-right: none;
+  }
+
+  .job-score {
+    grid-column: 1 / -1;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 20px;
+  }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - MOBILE
+======================================== */
+
+@media (max-width: 768px) {
+  .job-recommendations {
+    margin: 30px auto;
+    padding: 15px;
+  }
+
+  .recommendations-header h2 {
+    font-size: 28px;
+  }
+
+  .recommendations-header p {
+    font-size: 15px;
+  }
+
+  .recommendation-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .stat-card {
+    padding: 18px;
+  }
+
+  .stat-card h3 {
+    font-size: 21px;
+  }
+
+  .job-card {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .job-match-details {
+    border: none;
+    border-top: 1px solid #dbe3f0;
+    border-bottom: 1px solid #dbe3f0;
+    padding: 20px 0;
+  }
+
+  .progress-row {
+    grid-template-columns: 115px 1fr 35px;
+    gap: 7px;
+  }
+
+  .job-score {
+    grid-column: auto;
+    border: none;
+    padding-top: 0;
+  }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - SMALL MOBILE
+======================================== */
+
+@media (max-width: 420px) {
+  .recommendation-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .progress-row {
+    grid-template-columns: 1fr 35px;
+  }
+
+  .progress-row span {
+    grid-column: 1 / -1;
+  }
+
+  .job-heading {
+    align-items: flex-start;
+  }
+
+  .top-match {
+    margin-left: 65px;
+  }
+}

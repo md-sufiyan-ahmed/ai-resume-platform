@@ -1,0 +1,109 @@
+
+.resume-result {
+  max-width: 950px;
+  margin: 50px auto;
+  padding: 35px;
+  background: #f9fafb;
+  border-radius: 16px;
+}
+
+.resume-result h2 {
+  text-align: center;
+  font-size: 30px;
+  color: #111827;
+  margin-bottom: 30px;
+}
+
+.resume-result section {
+  background: #ffffff;
+  padding: 25px;
+  margin-bottom: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.resume-result section:last-child {
+  margin-bottom: 0;
+}
+
+.resume-result h3 {
+  color: #2563eb;
+  font-size: 21px;
+  margin-bottom: 18px;
+}
+
+.resume-result p {
+  color: #374151;
+  margin-bottom: 10px;
+  line-height: 1.7;
+}
+
+/* Personal Information separation */
+
+.resume-result section:first-of-type p {
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.025);
+}
+
+.resume-result section:first-of-type p:last-child {
+  border-bottom: none;
+  box-shadow: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.resume-result ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+}
+
+.resume-result li {
+  background: #eff6ff;
+  color: #1d4ed8;
+  padding: 9px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Education, Projects and Experience separation */
+
+.resume-result section > div {
+  margin-bottom: 18px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.025);
+}
+
+.resume-result section > div:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+  box-shadow: none;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+  .resume-result {
+    margin: 25px 15px;
+    padding: 20px;
+  }
+
+  .resume-result section {
+    padding: 18px;
+  }
+
+  .resume-result h2 {
+    font-size: 25px;
+  }
+
+  .resume-result h3 {
+    font-size: 19px;
+  }
+}
